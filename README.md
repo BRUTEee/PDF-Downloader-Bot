@@ -35,4 +35,3 @@ Protected platforms, such as Scribd, can show a document in a browser without ex
 - `/start` - Show help
 - `/help` - Show help
 - `/status` - Confirm the bot is running and list loaded extractors
-# PDF-Downloader-Bot
