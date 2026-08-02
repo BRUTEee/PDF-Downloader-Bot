@@ -1,0 +1,32 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime output
+downloads/*
+!downloads/.gitkeep
+temp/*
+!temp/.gitkeep
+
+# Local investigation scripts
+tmp_*.py
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
